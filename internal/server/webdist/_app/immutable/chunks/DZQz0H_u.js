@@ -1,0 +1,1 @@
+import{detectHighlightedLanguage as e}from"./De--1oqx.js";import{i as t,r as n,t as r}from"./DnasTJvJ.js";function i(n){let i=t(e(n));return i?{id:i,label:r(i),source:`prefill`}:null}function a(e,t){if(e){let t=n(e);if(t)return t}return t?i(t):null}export{a as resolveEditorLanguage};

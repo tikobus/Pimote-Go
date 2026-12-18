@@ -1,0 +1,1 @@
+function e(e){let t=new Date(e),n=Date.now()-t.getTime(),r=Math.floor(n/1e3),i=Math.floor(r/60),a=Math.floor(i/60),o=Math.floor(a/24);return r<60?`just now`:i<60?`${i}m ago`:a<24?`${a}h ago`:o<30?`${o}d ago`:t.toLocaleDateString()}export{e as t};

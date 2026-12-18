@@ -1,0 +1,1 @@
+import"./BfKt0tyd.js";import{n as e,r as t}from"./BIlo2xVI.js";import{n}from"./CMp9J7E-.js";var r={name:`arrow-left`,size:24,node:[[`path`,{d:`m12 19-7-7 7-7`}],[`path`,{d:`M19 12H5`}]]};r.node;var i=new Set([`$$slots`,`$$events`,`$$legacy`]);function a(a,o){let s=e(o,i);n(a,t(()=>s,{get icon(){return r}}))}export{a as t};
